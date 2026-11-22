@@ -96,6 +96,12 @@ Credit: [What is identity provisioning?](https://learn.microsoft.com/en-us/entra
 
 ---
 
+### Microsoft Entra Connect Sync Demo
+
+![entra-connect-sync](./hybrid-identity-entra-id.assets/entra-connect-sync.webp)
+
+---
+
 ### User Sign-In Names
 
 - A **User Principal Name (UPN)** looks like an email address: `alex@contoso.com`
