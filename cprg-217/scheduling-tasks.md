@@ -31,7 +31,7 @@
 
 - When a specific system event occurs.
 - At a specific time.
-- At a specific time on a daily/weekly/monthly/ day-of-week schedule.
+- At a specific time on a daily/weekly/monthly/day-of-week schedule.
 - When the computer enters an idle state.
 - When the task is registered.
 - When the system is booted.
@@ -48,11 +48,11 @@
 
 ### Task Scheduler - How To
 
-[How to check scheduled tasks in Windows](https://www.digitalcitizen.life/first-steps-working-task-scheduler/)
+- [How to check scheduled tasks in Windows](https://www.digitalcitizen.life/first-steps-working-task-scheduler/)
 
-[How to create a new task in Task Scheduler](https://www.backup4all.com/how-to-create-a-new-task-using-windows-task-scheduler-kb.html)
+-  [How to create a new task in Task Scheduler](https://www.backup4all.com/how-to-create-a-new-task-using-windows-task-scheduler-kb.html)
 
-[Create an automated task using Task Scheduler](https://www.windowscentral.com/how-create-automated-task-using-task-scheduler-windows-10)
+- [Create an automated task using Task Scheduler](https://www.windowscentral.com/how-create-automated-task-using-task-scheduler-windows-10)
 
 ---
 
@@ -168,19 +168,247 @@ Min(0-59)
 
 ---
 
+### What are `systemd` Timers?
+
+- **`systemd` timers** are the modern Linux alternative to `cron`, built directly into `systemd` (used by Ubuntu, RHEL, Debian, and Fedora).
+- Instead of one line in a crontab, a `systemd` timer uses **two paired unit files**:
+  1. **`.service` unit:** Defines *what* command or script to run.
+  2. **`.timer` unit:** Defines *when* to trigger that service.
+
+---
+
+### List `systemd` Timers
+
+![systemd-timers-list](./scheduling-tasks.assets/systemd-timers-list.webp)
+
+---
+
+### `cron` vs. `systemd` Timers
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>cron</th>
+      <th>systemd Timers</th>
+    </tr>
+  </thead>
+  <tbody style="font-size: 0.75em;">
+    <tr>
+      <td>Setup complexity</td>
+      <td>Simple one-line entry (crontab -e)</td>
+      <td>Two unit files (.service + .timer)</td>
+    </tr>
+    <tr>
+      <td>Granularity</td>
+      <td>Minimum 1 minute</td>
+      <td>Down to the second (or sub-second)</td>
+    </tr>
+    <tr>
+      <td>Missed runs (VM off)</td>
+      <td>Skipped until next schedule</td>
+      <td>Can catch up with Persistent=true</td>
+    </tr>
+    <tr>
+      <td>Logging</td>
+      <td>Manual redirection (&gt;&gt; file 2&gt;&amp;1)</td>
+      <td>Automatic via journalctl</td>
+    </tr>
+    <tr>
+      <td>Dependencies</td>
+      <td>None built-in</td>
+      <td>Can wait for network or services (After=)</td>
+    </tr>
+  </tbody>
+</table>
+
+- **Rule of thumb**: Use `cron` for quick user-level scripts; use `systemd` timers for production system services.
+
+---
+
+### Understanding Command Exit Codes
+
+- Every command or script returns a numeric **exit code** (0 to 255) when it finishes:
+  - **`0`** : Success
+  - **Nonzero (`1` to `255`)** : Failure (different codes can distinguish error types, such as `1` for runtime error or `2` for invalid arguments)
+- Check the previous command's exit code immediately:
+
+```bash
+# Linux / macOS (Bash)
+ls /nonexistent
+echo $?          # 2
+
+# Windows PowerShell
+$LASTEXITCODE
+```
+
+---
+
+### Setting Exit Codes in Bash Scripts
+
+- Never let a failed script silently return `0`!
+- Send error messages to **standard error (`>&2`)** and stop with a nonzero exit code (`exit 1`):
+
+```bash
+DATA_FILE="$BASE_DIR/data/servers.txt"
+
+if [ ! -r "$DATA_FILE" ]; then
+    echo "$(date '+%F %T') ERROR: Cannot read $DATA_FILE" >&2
+    exit 1
+fi
+
+# Print success and exit 0 only after the report is created
+echo "$(date '+%F %T') INFO: Report saved to $REPORT_FILE"
+exit 0
+```
+
+---
+
+### Chaining Commands with Exit Codes
+
+- Shells and scheduled jobs use exit codes to decide what runs next:
+  - **`cmd1 && cmd2`** : Run `cmd2` **only if** `cmd1` succeeds (exit `0`).
+  - **`cmd1 || cmd2`** : Run `cmd2` **only if** `cmd1` fails (nonzero exit).
+
+```bash
+# Create folder and run backup only if mkdir succeeds
+mkdir -p "$REPORT_DIR" && /bin/bash "$BASE_DIR/daily-report.sh"
+
+# Log an alert if the script returns a nonzero exit code
+/bin/bash "$BASE_DIR/daily-report.sh" || echo "Report job failed!" >&2
+```
+
+---
+
+### What Changes in Unattended Execution?
+
+- A script that works in your terminal often fails under `cron` or Task Scheduler because **nobody is at the keyboard**:
+  - **Different working directory:** `cron` typically starts in `$HOME`, not inside your script's folder.
+  - **Minimal environment:** `.bashrc` is not loaded; `$PATH` is short (often just `/usr/bin:/bin`).
+  - **No interactive input:** Commands like `read` or confirmation prompts hang or fail immediately.
+  - **No visible screen:** Anything printed without log redirection is lost (or emailed locally).
+
+---
+
+### The Relative-Path Trap
+
+- Suppose `daily-report.sh` uses relative paths (`data/servers.txt` and `reports/`):
+
+```bash
+# Works from inside the folder:
+cd "$HOME/activity7"
+./daily-report.sh             # Finds data/servers.txt and reports/
+
+# FAILS from anywhere else (even with the script's full path!):
+cd "$HOME"
+"$HOME/activity7/daily-report.sh"
+# Error: reports/report-....txt: No such file or directory
+```
+
+- Calling a script by its absolute path does **not** change the shell's current working directory!
+
+---
+
+### The Relative-Path Trap
+
+![relative-path-trap](./scheduling-tasks.assets/relative-path-trap.webp)
+
+---
+
+### Hardening for Unattended Execution
+
+- **Use absolute paths:** Define one `BASE_DIR="/home/student/activity7"` variable and derive all paths from it.
+- **Quote all path variables:** Always use `"$DATA_FILE"`, `"$REPORT_DIR"`, and `"$REPORT_FILE"`.
+- **Validate prerequisites:** Check `[ -r "$DATA_FILE" ]` and create output folders with `mkdir -p "$REPORT_DIR"`.
+- **Eliminate prompts:** Never use `read` or interactive confirmations.
+- **Report clearly:** Send errors to `>&2` with `exit 1`, and print success only after work finishes.
+
+---
+
+### Dynamic Script Directory Discovery
+
+- Instead of hardcoding `BASE_DIR="/home/student/activity7"`, a Bash script can discover its own folder automatically:
+
+```bash
+BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+DATA_FILE="$BASE_DIR/data/servers.txt"
+REPORT_DIR="$BASE_DIR/reports"
+```
+
+- Now the script works from any directory, even if you move or rename the project folder later!
+
+---
+
+### Capturing Output and Errors
+
+- Every Linux process has two output streams:
+  - **File Descriptor `1` (`stdout`):** Normal output messages.
+  - **File Descriptor `2` (`stderr`):** Error and diagnostic messages.
+- Test output redirection manually **before** adding a job to `cron`:
+
+```bash
+/bin/bash "/home/student/activity7/daily-report.sh" \
+    >> "/home/student/activity7/logs/cron.log" 2>&1
+```
+
+- **`>>`** appends `stdout` without erasing prior logs.
+- **`2>&1`** sends `stderr` into the same log file.
+- **Note:** The `logs/` parent directory must already exist (`>>` cannot create missing folders).
+
+---
+
+### Merge Output Streams
+
+![merge-output-streams](./scheduling-tasks.assets/merge-output-streams.webp)
+
+---
+
+### Why Redirection Order Matters
+
+- Bash evaluates redirections **from left to right**:
+  ```bash
+  # CORRECT: Redirect FD 1 to file first, then point FD 2 to FD 1 (the file)
+  /bin/bash "/home/student/activity7/daily-report.sh" >>
+    "/home/student/activity7/logs/cron.log" 2>&1
+  
+  # WRONG: Points FD 2 to the old stdout BEFORE redirecting FD 1 to the file!
+  /bin/bash "/home/student/activity7/daily-report.sh" 2>&1 >>
+    "/home/student/activity7/logs/cron.log"
+  ```
+
+- Always write **`>> "/path/to/file.log" 2>&1`** so errors are never lost.
+
+---
+
+### Troubleshooting Scheduled Jobs
+
+- When a scheduled job fails to produce output, follow a systematic diagnosis flow:
+  1. Check `crontab -l` for typos in paths or schedule expressions.
+  2. Inspect your captured log file (`tail -n 20 logs/cron.log`) for `stderr` messages like `No such file or directory` or `Permission denied`.
+  3. Test the exact command from `crontab` manually from `/tmp` or `$HOME`.
+  4. Verify the fix on the next scheduled run, then **remove any temporary `* * * * *` test entries**.
+
+---
+
 ### Key Takeaways
 
-- Windows Task Scheduler and Linux Cron Job are used to automate the execution of tasks (programs, scripts, or commands) at scheduled times or intervals.
-- Windows Task Scheduler provides flexible scheduling options through its GUI, including triggers based on time, events, or system states.
-- Cron uses a straightforward, compact syntax with five time fields followed by the command.
+- **Windows Task Scheduler**, **Linux `cron`**, and **`systemd` timers** automate recurring tasks across platforms.
+- **Exit codes (`0` = success, nonzero = failure)** tell shells, schedulers, and administrators whether an unattended job succeeded.
+- Reliable **unattended scripts** require absolute paths, quoted variables, input checks, and zero interactive prompts.
+- Always capture both stdout and stderr with **`>> "/abs/path/log" 2>&1`** so failures leave clear troubleshooting evidence.
+- Test redirection manually before scheduling, and always clean up temporary test jobs with `crontab -l`.
 
 ---
 
 ### Sources:
 
 - https://www.lenovo.com/ca/en/glossary/task-scheduler/
-- https://www.backup4all.com/how-to-create-a-new-task-using-windows-task-scheduler-kb.html
-- https://www.windowscentral.com/how-create-automated-task-using-task-scheduler-windows-10
+- [How to create a new task using Windows Task Scheduler](https://www.backup4all.com/how-to-create-a-new-task-using-windows-task-scheduler-kb.html)
+- [Create an automated task using Task Scheduler](https://www.windowscentral.com/how-create-automated-task-using-task-scheduler-windows-10)
 - https://cronitor.io/guides/cron-jobs
 - https://docs.passwork.pro/crontab-basics
 - https://crontab.guru/
+- [Systemd Timers: Alternative to cron on Linux](https://linuxblog.io/systemd-timers-alternative-cron-linux/)
+- [systemd.timer — Timer unit configuration](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html)
+- [Redirections](https://www.gnu.org/software/bash/manual/html_node/Redirections.html)
