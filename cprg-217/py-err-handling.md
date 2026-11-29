@@ -86,7 +86,7 @@ ZeroDivisionError: division by zero
 
 #### Handling Exceptions With `try-except` Block
 
-![try_except](./unit-02-slides.assets/try_except.webp)
+![try_except](./py-err-handling.assets/try_except.webp)
 
 ---
 
@@ -125,7 +125,7 @@ except:
 
 #### Proceeding After a Successful `try` With `else`
 
-![try_except_else](./unit-02-slides.assets/try_except_else.webp)
+![try_except_else](./py-err-handling.assets/try_except_else.webp)
 
 ---
 
@@ -149,7 +149,7 @@ else:
 
 #### Cleaning Up After Execution With `finally`
 
-![try_except_else_finally](./unit-02-slides.assets/try_except_else_finally.webp)
+![try_except_else_finally](./py-err-handling.assets/try_except_else_finally.webp)
 
 ---
 

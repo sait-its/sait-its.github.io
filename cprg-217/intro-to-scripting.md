@@ -238,7 +238,7 @@ python3 --version
 
 ### Need a Python Refresher?
 
-- If you feel rusty on Python basics (or if Week 1 has a shortened schedule), review **Harvard's CS50P (Lectures 0-4)** before Week 2:
+- If you feel rusty on Python basics, review **Harvard's CS50P (Lectures 0-4)**:
   - Lecture 0: Functions, Variables
   - Lecture 1: Conditionals
   - Lecture 2: Loops
