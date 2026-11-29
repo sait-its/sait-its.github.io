@@ -1,4 +1,6 @@
-## How to Effectively Use AI to Learn Coding
+## How to Effectively Use AI
+
+## To Learn Scripting
 
 ## Without Fooling Yourself
 
@@ -264,16 +266,15 @@
 ---
 
 ### A Quick Self-Check Before You Submit
-- Can I explain the algorithm in 2–3 sentences?
+- Can I explain the logic in 2–3 sentences?
 - Can I trace one example by hand?
-- Do I know time/space complexity (roughly)?
 - Can I modify it to handle one extra feature?
 - If the AI disappeared, could I rebuild it?
 
 ---
 
 ### Academic Integrity
-- Cite significant AI assistance in D2L dropbox comments 
+- Cite AI assistance in D2L dropbox comments 
 - **Only ONE rule: Do NOT submit code you can’t explain**
 - Your future self pays the bill for shortcuts
 
