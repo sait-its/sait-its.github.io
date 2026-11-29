@@ -111,7 +111,7 @@ Get-Module -ListAvailable
       <th>Example Cmdlet</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody style="font-size: 0.75em;">
     <tr>
       <td>Get</td>
       <td>Read / retrieve data</td>
@@ -127,22 +127,6 @@ Get-Module -ListAvailable
       <td>Create a new resource</td>
       <td>New-Item, New-ADUser</td>
     </tr>
-  </tbody>
-</table>
-
----
-
-### More Common Approved Verbs
-
-<table>
-  <thead>
-    <tr>
-      <th>Verb</th>
-      <th>Meaning</th>
-      <th>Example Cmdlet</th>
-    </tr>
-  </thead>
-  <tbody>
     <tr>
       <td>Remove</td>
       <td>Delete a resource</td>
@@ -160,6 +144,7 @@ Get-Module -ListAvailable
     </tr>
   </tbody>
 </table>
+
 
 ---
 
