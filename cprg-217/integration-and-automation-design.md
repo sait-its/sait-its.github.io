@@ -8,7 +8,7 @@
 
 - Designing modular **script architecture** and orchestrator workflows
 - Building **reusable functions** with clear input/output contracts
-- Externalizing settings with **configuration files (`config.json`)**
+- Externalizing settings with **configuration files**
 - Writing clear project **documentation (`README.md`)**
 - Using **AI coding agents** responsibly for refactoring, troubleshooting, and code review
 

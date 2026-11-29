@@ -1,6 +1,16 @@
-# Scripting
+## Scripting
 
-## Linux Scripting with Bash
+### Linux Scripting with Bash
+
+---
+
+### Topics
+
+- When to use Bash vs. Python on Linux
+- **Processes & communication:** Parent/child processes, exit codes, and standard streams
+- **Linux filesystem & paths:** Standard directory layout and absolute vs. relative paths
+- **System & Virtual Files:** Inspect system configuration and virtual kernel files to audit users and monitor hardware resources
+- **Service Management:** Manage `systemd` units and controlle services using `systemctl`
 
 ---
 

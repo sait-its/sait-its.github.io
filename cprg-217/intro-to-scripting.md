@@ -1,4 +1,13 @@
-# Introduction to Scripting
+## Introduction to Scripting
+
+---
+
+### Topics
+
+- What scripting is and why it is essential for **IT automation**
+- The "Big Three" scripting languages: **Bash, PowerShell, and Python**
+- Version control fundamentals with **Git**
+- Quick review of **core Python constructs**
 
 ---
 

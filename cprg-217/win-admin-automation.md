@@ -1,6 +1,14 @@
-# Scripting
+## Scripting
 
-## Windows Administration Automation
+### Windows Administration Automation
+
+---
+
+### Topics
+
+- Managing **local users and groups** (and bulk provisioning from CSV into Active Directory)
+- Automating **services, processes, event logs, and error handling**
+- Administering single and multiple servers with **PowerShell Remoting (WinRM)**
 
 ---
 

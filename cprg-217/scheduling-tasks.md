@@ -1,6 +1,15 @@
-# Scripting
+## Scripting
 
 ### Scheduling Automated Tasks
+
+---
+
+### Topics
+
+- Scheduling automated tasks across platforms (**Windows Task Scheduler**, **Linux cron**, and **systemd timers**)
+- Understanding and using **command exit codes**
+- Preparing scripts for reliable **unattended execution**
+- Capturing output and error logs for troubleshooting
 
 ---
 

@@ -1,6 +1,16 @@
-# Scripting
+## Scripting
 
-## Python Automation
+### Python Automation
+
+---
+
+### Topics
+
+- Automating file and directory operations with **pathlib**
+- Building reusable CLI tools with **argparse**
+- Validating user inputs and failing gracefully with exit codes
+- Fingerprinting files using **hashlib**
+- Organizing and grouping data with **lists and dictionaries**
 
 ---
 

@@ -1,6 +1,14 @@
-# Scripting
+## Scripting
 
-## Bash Fundamentals
+### Bash Fundamentals
+
+---
+
+### Topics
+
+- **Linux shells overview:** What a shell is, how it works, and common shells (`bash`, `zsh`, `sh`, `fish`)
+- **Creating & running scripts:** Shebang and executable permissions
+- **Variables, expressions, conditionals, loops and tests**
 
 ---
 

@@ -1,6 +1,16 @@
-# Scripting
+## Scripting
 
-## Windows Scripting with PowerShell
+### Windows Scripting with PowerShell
+
+---
+
+### Topics
+
+- Understanding Execution Policies
+- Variables, arrays, hashtables, flow control, loops, and functions
+- Querying Windows system details with **CIM (`Get-CimInstance`)**
+- Building structured summaries with **`[PSCustomObject]`**
+- Importing and exporting structured data (**CSV, JSON, and XML**)
 
 ---
 

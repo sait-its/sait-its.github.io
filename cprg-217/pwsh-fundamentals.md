@@ -1,6 +1,15 @@
-# Scripting
+## Scripting
 
-## PowerShell Fundamentals
+### PowerShell Fundamentals
+
+---
+
+### Topics
+
+- What PowerShell is and how versions & host applications work
+- Understanding Verb-Noun cmdlet syntax, parameters, and aliases
+- Finding commands with `Get-Command` and reading `Get-Help`
+- Working with **objects, properties, methods, pipelines, and filtering**
 
 ---
 
