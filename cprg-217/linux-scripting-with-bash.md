@@ -1,3 +1,9 @@
+# Scripting
+
+## Linux Scripting with Bash
+
+---
+
 ### Scripting Linux
 
 - On Linux, Python can be used just like traditional shell scripting languages such as Bash.
@@ -28,7 +34,7 @@
 
 - An instance of your command-line *process* starting a Python *process*:
 
-  ![parent-child-process](./unit-04-slides.assets/parent-child-process.gif) 
+  ![parent-child-process](./linux-scripting-with-bash.assets/parent-child-process.gif) 
 
 ---
 
@@ -59,7 +65,7 @@
 
 - These are the [standard streams](https://en.wikipedia.org/wiki/Standard_streams)—a cross-platform pattern for process communication.
 
-  ![stdin-stdout-stderr](./unit-04-slides.assets/stdin-stdout-stderr.webp) 
+  ![stdin-stdout-stderr](./linux-scripting-with-bash.assets/stdin-stdout-stderr.webp) 
 
 ---
 
@@ -76,7 +82,7 @@
 
 ### Unix/Linux File System
 
-![standard-unix-filesystem-hierarchy-1](./unit-04-slides.assets/standard-unix-filesystem-hierarchy-1.webp)
+![standard-unix-filesystem-hierarchy-1](./linux-scripting-with-bash.assets/standard-unix-filesystem-hierarchy-1.webp)
 
 ---
 

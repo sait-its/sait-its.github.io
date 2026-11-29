@@ -1,3 +1,9 @@
+# Scripting
+
+### Scheduling Automated Tasks
+
+---
+
 ### Scheduling Automated Tasks
 
 - Scheduling automated tasks is a fundamental aspect of system administration, allowing users and administrators to ensure that critical processes such as backups, updates, maintenance scripts, and custom workflows run reliably and on time.
@@ -36,7 +42,7 @@
 
 ### Windows Task Scheduler Interface
 
-![task-scheduler](./unit-06-slides.assets/task-scheduler.webp)
+![task-scheduler](./scheduling-tasks.assets/task-scheduler.webp)
 
 ---
 

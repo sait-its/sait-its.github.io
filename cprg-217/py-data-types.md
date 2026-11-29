@@ -45,7 +45,7 @@ print(x)     # Hello
 
 #### Built-in Data Types in Python
 
-![dt](./unit-03-slides.assets/Python-Data-Types.webp)
+![dt](./py-data-types.assets/Python-Data-Types.webp)
 
 ---
 
@@ -277,7 +277,7 @@ print(a ^ b)		# {'z', 'b', 'm', 'r', 'l', 'd'}
 
 - The **union** of two sets returns a new set that contains all unique elements from both sets. You can perform a union using the `|` operator or the [`.union()`](https://docs.python.org/3/library/stdtypes.html#frozenset.union) method.
 
-![Set Union Operation](./unit-03-slides.assets/set-union.69c7d74dd09f.png)
+![Set Union Operation](./py-data-types.assets/set-union.69c7d74dd09f.png)
 
 ---
 
@@ -285,7 +285,7 @@ print(a ^ b)		# {'z', 'b', 'm', 'r', 'l', 'd'}
 
 - The **intersection** of two sets is a new set containing only the elements common to both sets. You can use the `&` operator or the [`.intersection()`](https://docs.python.org/3/library/stdtypes.html#frozenset.intersection) method to perform an intersection.
 
-![Set Intersection Operation](./unit-03-slides.assets/set-intersection.787a3db7e6b6.png)
+![Set Intersection Operation](./py-data-types.assets/set-intersection.787a3db7e6b6.png)
 
 ---
 
@@ -293,7 +293,7 @@ print(a ^ b)		# {'z', 'b', 'm', 'r', 'l', 'd'}
 
 - The **difference** between two sets is a new set containing elements that are in the first set but not in the second. You can perform a difference using the `-` operator or the [`.difference()`](https://docs.python.org/3/library/stdtypes.html#frozenset.difference) method.
 
-![Set Difference Operation](./unit-03-slides.assets/set-difference.c25b4e25419a.png)
+![Set Difference Operation](./py-data-types.assets/set-difference.c25b4e25419a.png)
 
 ---
 
@@ -301,7 +301,7 @@ print(a ^ b)		# {'z', 'b', 'm', 'r', 'l', 'd'}
 
 - The **symmetric difference** between two sets is a new set containing all the elements that appear in either set but not both. You can perform a symmetric difference using the `^` operator or the [`.symmetric_difference()`](https://docs.python.org/3/library/stdtypes.html#frozenset.symmetric_difference) method.
 
-![set-symmetric-difference.cf0de76c1c6c](./unit-03-slides.assets/set-symmetric-difference.cf0de76c1c6c.png)
+![set-symmetric-difference.cf0de76c1c6c](./py-data-types.assets/set-symmetric-difference.cf0de76c1c6c.png)
 
 ---
 
@@ -460,7 +460,7 @@ json.dumps(food_ratings)
 
 ### Serialize Python Data Types to JSON
 
-![py-dt-json](./unit-03-slides.assets/py-dt-json.png)
+![py-dt-json](./py-data-types.assets/py-dt-json.png)
 
 ---
 

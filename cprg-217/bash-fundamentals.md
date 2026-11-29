@@ -1,11 +1,19 @@
-### Introduction to Linux Shell
+# Scripting
 
-- A Linux shell is a program that provides a command-line interface (CLI) for users to interact with the operating system.
-- It acts as an intermediary between the user and the system's kernel, allowing users to enter commands, run programs, manage files, and automate tasks through scripts.
+## Bash Fundamentals
 
 ---
 
-### Introduction to Linux Shell
+### What is a Linux Shell
+
+- A Linux shell is a program that provides a command-line interface (CLI) for users to interact with the OS.
+- It acts as an intermediary between the user and the system's kernel, allowing users to enter commands, run programs, manage files, and automate tasks through scripts.
+
+![what-is-shell](./bash-fundamentals.assets/what-is-shell.png)
+
+---
+
+### How Linux Shell Works
 
 - When you type a command into a shell, the shell interprets your input and passes it to the operating system to execute.
 - After the command runs, the shell displays the output or any resulting messages.
@@ -55,12 +63,11 @@
 
 ### Executing a Shell Script
 
-```bash
-#!/usr/bin/bash
-echo "Hello World"
-```
-
 - Create a file `hello-world.sh` that prints "Hello World" to the stdout.
+  ```bash
+  #!/usr/bin/bash
+  echo "Hello World"
+  ```
 - You can use `bash hello-world.sh` to execute it.
 - Or modify the file permissions and allow execution of the script by `chmod u+x hello-world.sh`. Use `ls -l` to verify the permissions of the file. Use `./hello-world.sh` to run it.
 

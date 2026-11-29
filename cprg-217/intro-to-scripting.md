@@ -1,4 +1,4 @@
-## Introduction to Scripting
+# Introduction to Scripting
 
 ---
 

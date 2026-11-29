@@ -1,4 +1,4 @@
-## Scripting
+# Scripting
 
 ## Windows Scripting with PowerShell
 

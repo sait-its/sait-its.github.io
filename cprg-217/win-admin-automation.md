@@ -1,4 +1,4 @@
-## Scripting
+# Scripting
 
 ## Windows Administration Automation
 
