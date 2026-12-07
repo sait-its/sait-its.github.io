@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>CPSY 206 Virtualization Fundamentals</title>
+
+		<link rel="icon" href="../assets/slide-favicon.ico" type="image/x-icon">
+		<link rel="icon" href="../assets/slide-favicon-16x16.png" sizes="16x16" type="image/png">
+		<link rel="icon" href="../assets/slide-favicon-32x32.png" sizes="32x32" type="image/png">
+
+		<link rel="stylesheet" href="../dist/reset.css">
+		<link rel="stylesheet" href="../dist/reveal.css">
+		<link rel="stylesheet" href="../dist/theme/white.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="../dist/plugin/highlight/github.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section
+					data-background-color="ivory"
+					data-background-image="../assets/sait-logo.png"
+					data-background-size="3em"
+					data-background-position="top right"
+					data-separator="---"
+				>
+					<a href="../viewer.html?file=cpsy-206/dc-and-virt-fun.md">DC and Virtualization Fundamentals</a></br>
+					<a href="../viewer.html?file=cpsy-206/on-prem-virt.md">On-Premises Virtualization</a></br>
+					<a href="../viewer.html?file=cpsy-206/intro-to-cloud.md">Intro to Cloud Computing</a></br>
+					<a href="../viewer.html?file=cpsy-206/intro-to-azure.md">Intro to Microsoft Azure</a></br>
+					<a href="../viewer.html?file=cpsy-206/pve-vm-lifecycle.md">Proxmox VM Lifecycle Management</a></br>
+					<a href="../viewer.html?file=cpsy-206/pve-iam.md">Proxmox Identity and Access Management</a></br>
+					<a href="../viewer.html?file=cpsy-206/azure-iam.md">Azure Identity and Access Management</a></br>
+					<a href="../viewer.html?file=cpsy-206/pve-virt-net.md">Proxmox Virtual Networking</a></br>
+					<a href="../viewer.html?file=cpsy-206/azure-virt-net.md">Azure Virtual Network</a></br>
+					<a href="../viewer.html?file=cpsy-206/azure-cli.md">Azure CLI</a></br>
+					<a href="../viewer.html?file=cpsy-206/azure-ha-scale.md">Azure High Availability and Scalability</a></br>
+					<a href="../viewer.html?file=cpsy-206/azure-mgmt-gov.md">Azure Management and Governance</a></br>
+					<a href="../viewer.html?file=cpsy-206/scripting-pve.md">Scripting Proxmox</a></br>
+				</section>
+			</div>
+		</div>
+
+		<script src="../dist/reveal.js"></script>
+		<script src="../dist/plugin/notes.js"></script>
+		<script src="../dist/plugin/markdown.js"></script>
+		<script src="../dist/plugin/highlight.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+				disableLayout: false,
+				slideNumber: 'c/t',
+				width: 1100,
+				height: 800,
+				margin: 0.05,
+				minScale: 0.2,
+				maxScale: 2.0,
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+			});
+		</script>
+	</body>
+</html>
