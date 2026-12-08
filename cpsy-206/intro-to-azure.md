@@ -120,7 +120,7 @@
 
 ### Azure Resource Manager
 
-![image-20261207111617846](./intro-to-azure.assets/image-20261207111617846.png)
+![azure-resource-mgr](./intro-to-azure.assets/azure-resource-mgr.webp)
 
 ---
 
@@ -139,8 +139,13 @@
 - Manage your infrastructure through declarative templates rather than scripts.
 - Deploy, manage, and monitor all the resources for your solution as a group, rather than handling these resources individually.
 - Redeploy your solution throughout the development lifecycle and have confidence your resources are deployed in a consistent state.
+
+---
+
+### Benefits of Using Resource Manager
+
 - Define the dependencies between resources so they're deployed in the correct order.
-- Apply access control to all services because Azure role-based access control (Azure RBAC) is natively integrated into the management platform.
+- Apply access control to all services because Azure role-based access control (Azure **RBAC**) is natively integrated into the management platform.
 - Apply tags to resources to logically organize all the resources in your subscription.
 - Clarify your organization's billing by viewing costs for a group of resources that share the same tag.
 
@@ -174,7 +179,7 @@
 
 ### Resources
 
-- https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/
-- https://learn.microsoft.com/en-us/azure/virtual-machines/
-- https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview
-- https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles
+- [Azure architecture and services](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/)
+- [Azure VM](https://learn.microsoft.com/en-us/azure/virtual-machines/)
+- [Azure Resource Manager](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview)
+- [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles)

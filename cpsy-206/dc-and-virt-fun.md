@@ -25,7 +25,7 @@
 
 ### What is Virtualization
 
-![image-20261207103045410](./dc-and-virt-fun.assets/image-20261207103045410.png)
+![what-is-virt](./dc-and-virt-fun.assets/what-is-virt.webp)
 
 ---
 
@@ -124,7 +124,7 @@
 
 ---
 
-### Why On-Premises Data Centres Still Matter
+### Why On-Prem Data Centres Still Matter
 
 - Sensitive data (e.g., personal, financial, healthcare, or regulated data) may need to stay on-premises to meet privacy laws, data residency requirements, or organizational security policies.
 - On-prem DCs give organizations full control over where data is stored, who can access it, and how it is secured.
@@ -132,9 +132,27 @@
 
 ---
 
-### Hybrid Model – On-prem & Public Cloud
+### Hybrid Model – On-Prem & Public Cloud
 
 - A **hybrid cloud model** combines an organization’s own on-premises infrastructure with public cloud services.
 - Sensitive or critical workloads can remain on-premises, while less sensitive or scalable workloads run in the public cloud.
 - This approach gives organizations more flexibility, allowing them to balance security, control, cost, and performance.
 - Hybrid cloud also supports gradual cloud adoption, so businesses can modernize systems without moving everything at once.
+
+---
+
+### Key Takeaways
+
+- **Virtualization** creates software-based representations of physical resources (servers, storage, networks, desktops), reducing IT costs while improving efficiency and agility.
+- A **virtual machine (VM)** packages a guest OS and virtualized hardware into files, managed and isolated by a **hypervisor**.
+- **Type 1 (bare-metal) hypervisors** run directly on hardware for enterprise and cloud performance, while **Type 2 (hosted) hypervisors** run on a host OS for desktop and developer convenience.
+- Virtualization enables server consolidation, rapid provisioning, isolated dev/test environments, faster disaster recovery, and legacy system support.
+
+---
+
+### Key Takeaways
+
+- **DCs** provide reliable, secure facilities for IT infrastructure, and virtualization helps overcome traditional challenges like underutilized servers, high costs, and slow scaling.
+- **Cloud computing** builds on virtualization to deliver pooled, on-demand resources that scale quickly and reduce hardware waste.
+- **On-premises data centres** remain essential for sensitive or regulated data, full administrative control, and low-latency local workloads.
+- A **hybrid model** combines on-premises infrastructure with public cloud services, allowing organizations to balance security, control, scalability, and cost.
