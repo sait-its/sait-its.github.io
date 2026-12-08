@@ -114,7 +114,7 @@
 
 ### Resources
 
-- https://pve.proxmox.com/pve-docs/chapter-qm.html#_managing_virtual_machines_with_span_class_monospaced_qm_span
-- https://pve.proxmox.com/pve-docs/pve-admin-guide.html#_strong_pvesh_strong_shell_interface_for_the_proxmox_ve_api
+- [Managing Virtual Machines with qm](https://pve.proxmox.com/pve-docs/chapter-qm.html#_managing_virtual_machines_with_span_class_monospaced_qm_span)
+- [**pvesh** - Shell interface for the Proxmox VE API](https://pve.proxmox.com/pve-docs/pve-admin-guide.html#_strong_pvesh_strong_shell_interface_for_the_proxmox_ve_api)
 - https://pve.proxmox.com/pve-docs/pvesh.1.html
 - https://linuxcommandlibrary.com/man/pvesh

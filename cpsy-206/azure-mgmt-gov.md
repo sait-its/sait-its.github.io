@@ -86,9 +86,9 @@
 
 ---
 
-### Microsoft Cost Management
+### Azure Cost Management
 
-![image-20261207124551052](./azure-mgmt-gov.assets/image-20261207124551052.png)
+![azure-cost-mgmt](./azure-mgmt-gov.assets/azure-cost-mgmt.webp)
 
 ---
 
@@ -102,7 +102,7 @@
 
 ### Factors That Affect Azure Costs
 
-![image-20261207124624543](./azure-mgmt-gov.assets/image-20261207124624543.png)
+![azure-cost-factor](./azure-mgmt-gov.assets/azure-cost-factor.webp)
 
 ---
 
@@ -124,7 +124,7 @@
 
 ### Tags for Cost Management
 
-![image-20261207124700484](./azure-mgmt-gov.assets/image-20261207124700484.png)
+![resource-tag-use-cases](./azure-mgmt-gov.assets/resource-tag-use-cases.webp)
 
 ---
 
@@ -193,5 +193,5 @@
 
 ### Resources
 
-- https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/
-- https://www.future-processing.com/blog/azure-governance-guide/
+- [Describe Azure management and governance](https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/)
+- [The guide to Azure Governance](https://www.future-processing.com/blog/azure-governance-guide/)

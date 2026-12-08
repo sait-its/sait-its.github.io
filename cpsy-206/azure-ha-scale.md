@@ -21,7 +21,7 @@
 ### What is High Availability?
 
 - **High availability** is a quality of computing infrastructure that allows it to continue functioning, even when some of its components fail. This is important for mission-critical systems that cannot tolerate interruption in service, and any downtime can cause damage or result in financial loss.
-- Highly available systems guarantee a certain percentage of uptime—for example, a system that has 99.9% uptime will be down only 0.1% of the time—0.365 days or 8.76 hours per year. The number of “nines” is commonly used to indicate the degree of high availability. For example, “five nines” indicates a system that is up 99.999% of the time.
+- Highly available systems guarantee a specific uptime percentage, often measured in "nines." For example, 99.9% uptime limits downtime to 0.1% (8.76 hours per year), while "**five nines**" represents **99.999%** uptime.
 
 ---
 
@@ -51,15 +51,13 @@
 
 ### Components Enabling High Availability
 
-![image-20261207124356433](./azure-ha-scale.assets/image-20261207124356433.png)
+![failover-vs-lb](./azure-ha-scale.assets/failover-vs-lb.svg)
 
 ---
 
 ### Components Enabling High Availability
 
 - **Clustering:** a cluster contains several nodes that serve a similar purpose, and users typically access and view the entire cluster as one unit. Each node in the cluster can potentially failover to another node if failure occurs. By setting up replication within the cluster, you can create redundancy between cluster nodes.
-
-  ![image-20261207124414678](./azure-ha-scale.assets/image-20261207124414678.png)
 
 ---
 
@@ -193,7 +191,7 @@
 
 ### Resources
 
-- https://www.netapp.com/blog/azure-high-availability-basic-concepts-and-a-checklist/
-- https://learn.microsoft.com/en-us/azure/reliability/regions-overview
-- https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview
-- https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview
+- [Azure High Availability: Basic Concepts](https://www.netapp.com/blog/azure-high-availability-basic-concepts-and-a-checklist/)
+- [What are Azure regions](https://learn.microsoft.com/en-us/azure/reliability/regions-overview)
+- [What are availability zones](https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview)
+- [What are Virtual Machine Scale Sets](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview)
