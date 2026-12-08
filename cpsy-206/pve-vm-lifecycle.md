@@ -195,4 +195,4 @@
 
 - https://pve.proxmox.com/pve-docs/
 - https://bpg.sh/docs/guides/vm-lifecycle/
-- https://kestra.io/resources/infrastructure/vm-lifecycle-management
+- [VM Lifecycle Management](https://kestra.io/resources/infrastructure/vm-lifecycle-management)

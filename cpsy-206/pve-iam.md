@@ -47,9 +47,9 @@
 
 ---
 
-### IAM Configuration Phase and Operation Phase
+### IAM Configuration and Operation Phase
 
-![image-20261207113824914](./pve-iam.assets/image-20261207113824914.png)
+![iam-phases](./pve-iam.assets/iam-phases.webp)
 
 ---
 
@@ -153,7 +153,7 @@
 
 ---
 
-### Real-World Example — Instructor or Lab Admin
+### IAM Example — Lab Admin
 
 - A lab administrator may use a PAM account because they also need trusted host-level access.
 - The account can be assigned broad permissions across lab nodes, storage, and student VM pools.
@@ -162,7 +162,7 @@
 
 ---
 
-### Real-World Example — Student or Standard User
+### IAM Example — Student
 
 - A student can use a Proxmox VE Authentication Server account because they only need access to assigned VMs.
 - The student can be placed in a group such as “Students” to simplify permission management.
@@ -171,7 +171,7 @@
 
 ---
 
-### Real-World Example — Monitoring Tool
+### IAM Example — Monitoring Tool
 
 - A monitoring system should use a dedicated Proxmox-only user instead of a personal administrator account.
 - An API token can be created for the monitoring tool so no password is stored in the tool.
@@ -180,7 +180,7 @@
 
 ---
 
-### Real-World Example — Automation Workflow
+### IAM Example — Automation Workflow
 
 - Automation tools can use an API token to provision and remove Proxmox resources.
 - The automation identity should be scoped only to the pools, storage, and networks it manages.
@@ -210,7 +210,7 @@
 
 ### Resources
 
-- https://pve.proxmox.com/pve-docs/chapter-pveum.html
+- [Proxmox User Management](https://pve.proxmox.com/pve-docs/chapter-pveum.html)
 - https://en.wikipedia.org/wiki/Linux_PAM
-- https://www.microsoft.com/en-ca/security/business/security-101/what-is-identity-access-management-iam
-- https://en.wikipedia.org/wiki/Identity_and_access_management
+- [What is identity and access management (IAM)](https://www.microsoft.com/en-ca/security/business/security-101/what-is-identity-access-management-iam)
+- [Identity and access management](https://en.wikipedia.org/wiki/Identity_and_access_management)
