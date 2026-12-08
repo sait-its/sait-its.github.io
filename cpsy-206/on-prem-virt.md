@@ -126,7 +126,7 @@
 
 ### Installing Proxmox VE
 
-![image-20261207110734948](./on-prem-virt.assets/image-20261207110734948.png)
+![pve-9-install](./on-prem-virt.assets/pve-9-install.webp)
 
 ---
 
@@ -135,7 +135,7 @@
 - Proxmox VE is simple. Everything can be done through your web browser (Latest Firefox or Google Chrome is preferred).
 - Connecting to the server opens the login window, where Proxmox VE supports multiple AuthN backends (realms).
 
-![image-20261207110758382](./on-prem-virt.assets/image-20261207110758382.png)
+![pve-gui-login](./on-prem-virt.assets/pve-gui-login.png)
 
 ---
 
@@ -151,11 +151,11 @@
 
 ### Proxmox GUI Overview
 
-![image-20261207110820937](./on-prem-virt.assets/image-20261207110820937.png)
+![pve-web-ui-overview](./on-prem-virt.assets/pve-web-ui-overview.webp)
 
 ---
 
 ### Resources
 
-- https://www.proxmox.com/en/products/proxmox-virtual-environment/features
+- [Proxmox Features](https://www.proxmox.com/en/products/proxmox-virtual-environment/features)
 - https://pve.proxmox.com/pve-docs/index.html

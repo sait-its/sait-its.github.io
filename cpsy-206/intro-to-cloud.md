@@ -20,19 +20,19 @@
 
 ---
 
-### Cloud Infrastructure: Physical & Virtual Layers
+### Cloud Infra: Physical & Virtual Layers
 
 - **Physical data centres:** Cloud providers operate large-scale data centres filled with servers, storage systems, and network devices that supply computing power, storage capacity, and connectivity.
-- **Virtualisation layer:** A hypervisor software abstracts these hardware resources to create virtual machines and networks. This allows multiple isolated computing environments to run on shared physical hardware with high efficiency.
+- **Virtualisation layer:** Hypervisor software abstracts hardware resources to create virtual machines and networks, allowing multiple isolated environments to share physical hardware efficiently.
 - **Software-defined infrastructure:** Cloud data centres heavily use software-defined technologies (for compute, storage, and networking) to flexibly allocate and manage resources through code and automation.
 
 ---
 
-### Cloud Infrastructure: Orchestration & Services
+### Cloud Infra: Orchestration & Services
 
-- **Orchestration & automation:** Cloud providers use advanced management software to coordinate resource provisioning, scaling, and configuration across the virtualized infrastructure. This automation supports rapid deployment and dynamic scaling of services.
+- **Orchestration & automation:** Cloud providers use management software to automate provisioning, scaling, and configuration across virtualized infrastructure, enabling rapid deployment and dynamic scaling.
 - **Service delivery:** The ultimate output is IT services on demand. Virtual servers, databases, storage, or applications delivered to customers via the internet from the provider’s robust, multi-tenant infrastructure.
-- **Abstraction for users:** By combining hardware, virtualization, and orchestration, cloud providers hide complexity from users, offering an experience where infrastructure is managed for you and accessed as a utility service.
+- **Abstraction for users:** By combining hardware, virtualization, and orchestration, cloud providers abstract complexity and deliver managed infrastructure as a utility.
 
 ---
 
@@ -60,13 +60,19 @@
 - **“X as a Service”:** Cloud offerings are delivered in layers: infrastructure, platform, and software – each model shifts certain management responsibilities from the customer to the provider.
 - **IaaS (Infrastructure as a Service):** Customer rents basic IT resources (e.g., VMs, storage, networks). You manage OS and software; provider manages hardware & virtualization.
 - **PaaS (Platform as a Service):** Customer uses a pre-configured platform (OS, runtime, database) to deploy applications. You manage apps & data; provider manages infrastructure & runtime.
+
+---
+
+### Cloud Service Models
+
 - **SaaS (Software as a Service):** Customer uses the provider’s finished application. Provider manages everything (data centres to app); you simply use the software.
+- **AIaaS (Artificial intelligence as a Service)**: Customer access and utilize AI capabilities without the need to invest in and maintain the underlying infrastructure. Read: [What is AIaaS?](https://azure.microsoft.com/en-ca/resources/cloud-computing-dictionary/what-is-aiaas)
 
 ---
 
 ### Shared Responsibility Model
 
-![image-20261207111010875](./intro-to-cloud.assets/image-20261207111010875.png)
+![shared-resp-model](./intro-to-cloud.assets/shared-resp-model.webp)
 
 ---
 
@@ -105,7 +111,7 @@
 
 ### Cloud Deployment Models
 
-![image-20261207111034320](./intro-to-cloud.assets/image-20261207111034320.png)
+![cloud-deploy-models](./intro-to-cloud.assets/cloud-deploy-models.webp)
 
 ---
 
@@ -122,6 +128,11 @@
 
 - **Open to all:** Cloud services offered by a third-party provider to the general public or multiple enterprises on a shared infrastructure.
 - **Off-premises provider hosting:** Infrastructure is located at the provider’s data centres, not at the customer site. The provider owns, manages, and maintains all hardware and core software.
+
+---
+
+### Public Cloud
+
 - **Pay-per-use model:** Often available for free or on a usage-based pricing (pay for what you consume). Highly scalable and does not require upfront capital investment in infrastructure.
 - **Multi-tenancy:** Resources may be shared among multiple customers, with isolation ensuring security. Customers have limited control over underlying hardware but benefit from ease of use and elasticity.
 
@@ -131,6 +142,11 @@
 
 - **Shared infrastructure:** Cloud environment jointly used by several organizations with common objectives or regulatory requirements (e.g., government agencies, healthcare data).
 - **Collaborative management:** A community cloud can be hosted on-premise by one of the participants or externally by a third-party, and management may be shared or outsourced.
+
+---
+
+### Community Cloud
+
 - **Cost & benefit sharing:** Expenses and resources are shared across the community. Economies of scale are present, but savings are less than a fully public cloud since user base is limited.
 - **Example:** Multiple organizations in the same sector (e.g., municipal departments or hospitals) pooling resources for a joint cloud to meet their common security and compliance needs.
 
@@ -153,8 +169,8 @@
 
 ### On-Premises vs Public Cloud
 
-- **Scalability & capacity:** Scaling on-premises requires purchasing and installing new hardware, leading to slower expansion and potential over-provisioning. In a public cloud, capacity can be added or removed on-demand (rapid elasticity), enabling quick expansion for peak loads and cost savings when demand drops.
-- **Security & compliance:** On-premises setups keep data in-house, which can ease compliance with data privacy regulations and give companies a sense of control over security. Public cloud providers offer strong security and compliance certifications, but organizations must trust a third party with sensitive data and ensure provider meets all regulatory requirements.
+- **Scalability & capacity:** Scaling on-premises requires buying and installing hardware, causing slower expansion and potential over-provisioning. Public clouds offer rapid elasticity to adjust capacity on demand, handling peak loads quickly while reducing costs when demand drops.
+- **Security & compliance:** On-premises setups keep data in-house, offering direct security control and easier privacy compliance. While public cloud providers offer strong security and compliance certifications, they require trusting a third party with sensitive data and verifying regulatory alignment.
 
 ---
 
@@ -162,6 +178,11 @@
 
 - **CapEx vs OpEx:** Consider financial strategy – capital outlay for on-premises hardware vs. usage-based costs in cloud. Some organizations prefer predictable long-term investment, others value cloud’s operational flexibility.
 - **Regulatory requirements:** Evaluate whether data or workloads must remain on-premises for privacy, compliance, or latency reasons. If strict data residency/security needs exist, a private or hybrid cloud may be more appropriate.
+
+---
+
+### Choosing the Right Approach
+
 - **IT expertise & resources:** Organizations with strong IT teams may manage on-prem infrastructure effectively, whereas others may adopt cloud to offload management to the provider and focus on core business activities.
 - **Workload characteristics:** Steady workloads running 24/7 might be more cost-efficient on owned hardware, while highly variable or unpredictable demand is often best served by cloud’s on-demand scalability.
 
@@ -169,7 +190,7 @@
 
 ### Cloud Computing Vendors
 
-- The three largest cloud computing providers by market share, commonly referred to as **hyperscalers**, are Amazon Web Services (AWS), Microsoft Azure, and Google Cloud. These companies dominate the global cloud market due to their extensive infrastructure, broad service offerings, and scalability.
+- Amazon Web Services (AWS), Microsoft Azure, and Google Cloud are the three largest cloud providers by market share. Known as **hyperscalers**, they dominate the global market through extensive infrastructure, broad service offerings, and scalability.
 - **Alternative cloud providers:** Offer specialized services with benefits such as lower costs, clearer pricing, data sovereignty, regulatory alignment, and industry-specific solutions.
 - **Role in multi-cloud:** Often complement hyperscalers in multi-cloud strategies rather than replacing them, helping optimize performance, compliance, and cost.
 
