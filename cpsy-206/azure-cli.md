@@ -124,5 +124,5 @@
 
 ### Resources
 
-- https://learn.microsoft.com/en-us/cli/azure/what-is-azure-cli
-- https://learn.microsoft.com/en-us/cli/azure/get-started-with-azure-cli
+- [What is the Azure CLI](https://learn.microsoft.com/en-us/cli/azure/what-is-azure-cli)
+- [Get started with Azure CLI](https://learn.microsoft.com/en-us/cli/azure/get-started-with-azure-cli)

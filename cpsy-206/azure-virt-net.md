@@ -25,7 +25,7 @@
 
 ### Azure Virtual Network
 
-![image-20261207123239308](./azure-virt-net.assets/image-20261207123239308.png)
+![azure-virt-net](./azure-virt-net.assets/azure-virt-net.webp)
 
 ---
 
@@ -113,4 +113,4 @@
 
 ### Resources
 
-- https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview
+- [What is Azure Virtual Network](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview)

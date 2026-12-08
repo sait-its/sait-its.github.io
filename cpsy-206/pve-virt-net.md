@@ -21,6 +21,11 @@
 
 - Proxmox VE networking is built on the standard Linux network stack, which means it uses familiar Linux concepts such as interfaces, bridges, bonds, VLANs, routing, and firewall rules.
 - A Proxmox host needs networking for several purposes, including management access, VM and container traffic, storage traffic, backups, cluster communication, and migration.
+
+---
+
+### Proxmox Networking Overview
+
 - The most common Proxmox network design uses **Linux bridges**, which allow virtual machines and containers to connect to the same physical network as the host.
 - More advanced network designs can include VLANs for segmentation, bonding for redundancy, routed networking for hosted environments, NAT for private networks, and SDN for larger clusters.
 
@@ -46,7 +51,7 @@
 
 ### Bridged Networking
 
-![image-20261207121859930](./pve-virt-net.assets/image-20261207121859930.png)
+![pve-bridged-net](./pve-virt-net.assets/pve-bridged-net.webp)
 
 ---
 
@@ -79,7 +84,7 @@
 
 ### VLANs
 
-- **VLANs** divide a physical network into multiple logical networks, allowing different types of traffic to remain separated even when they share the same cables and switches.
+- **VLANs** partition a physical network into multiple logical networks, isolating different traffic types across shared cables and switches.
 - Each VLAN uses a tag number, and switches, Proxmox bridges, and guest network adapters must be configured consistently for VLAN traffic to work correctly.
 - VLANs are useful for separating management traffic, storage traffic, backup traffic, student networks, production workloads, and test environments.
 - **VLAN-aware bridges** allow a single bridge to carry multiple VLANs, which can simplify configuration when many isolated networks need to share the same physical uplink.
@@ -106,7 +111,7 @@
 
 ### Network Bonding
 
-![image-20261207122937279](./pve-virt-net.assets/image-20261207122937279.png)
+![pve-net-bonding](./pve-virt-net.assets/pve-net-bonding.webp)
 
 ---
 
@@ -157,4 +162,4 @@
 
 ### Resources
 
-- https://pve.proxmox.com/pve-docs/chapter-sysadmin.html#sysadmin_network_configuration
+- [Proxmox Host System Administration](https://pve.proxmox.com/pve-docs/chapter-sysadmin.html#sysadmin_network_configuration)

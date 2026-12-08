@@ -16,7 +16,7 @@
 
 ### IAM Core Functionality
 
-- **Identity management:** The process of creating, storing, and managing identity information. Identity providers (IdP) are software solutions that are used to track and manage user identities, as well as the permissions and access levels associated with those identities.
+- **Identity management:** Identity providers (IdPs) are software solutions that create, store, and manage user identities, along with their associated permissions and access levels.
 - **Identity federation:** Allow users who already have passwords elsewhere (for example, in your enterprise network or with an internet or social identity provider) to access your system.
 - **Provisioning and deprovisioning of users:** Create and manage user accounts, including specifying which users can access which resources and assigning permissions and access levels.
 
@@ -26,7 +26,7 @@
 
 - **Authentication of users:** Confirm that a user, machine, or software component is who or what they claim to be.
 - **Authorization of users:** Ensures a user is granted the exact level and type of access to a tool they're entitled to.
-- **Access control:** The process of determining who or what has access to which resources. This process includes defining user roles and permissions, as well as setting up authentication and authorization mechanisms. Access controls regulate access to systems and data.
+- **Access control:** Access controls regulate who or what can access specific systems and data by defining roles and permissions, and implementing authentication and authorization mechanisms.
 - **Reports and monitoring:** Generate reports about platform actions (such as sign-in time, systems accessed, and type of authentication) to ensure compliance and assess security risks.
 
 ---
@@ -54,7 +54,7 @@
 ### Authentication
 
 - **Authentication** challenges a person, software component, or hardware device for credentials to verify their identity or prove they're who or what they claim to be.
-- Authentication typically requires credentials such as a username and password, fingerprints, certificates, or one-time passcodes. Authentication is sometimes shortened to *AuthN*.
+- Authentication, aka *AuthN*, typically requires credentials such as a username and password, fingerprints, certificates, or one-time passcodes.
 - **Multifactor authentication (MFA)** is a security measure that requires users to provide more than one piece of evidence to verify their identity.
 - **Single sign-on (SSO)** lets users authenticate their identity once and then silently authenticate later when accessing various resources that rely on the same identity.
 
@@ -70,7 +70,7 @@
 
 ### AuthN vs. AuthZ
 
-![image-20261207114203688](./azure-iam.assets/image-20261207114203688.png)
+![authn-vs-authz](./azure-iam.assets/authn-vs-authz.webp)
 
 ---
 
@@ -82,9 +82,9 @@
 
 ### IAM Example
 
-- You first go to reception to start the "authentication process." You show an identification card and credit card and the receptionist matches your ID against the online reservation. After the receptionist verifies who you are, the receptionist grants you permission to access the room you're assigned to. You're given a keycard and can go now to your room.
+- First, you start the authentication process at reception by presenting your ID and credit card to match your online reservation. Once verified, the receptionist grants access to your assigned room and gives you a keycard.
 
-![image-20261207114303678](./azure-iam.assets/image-20261207114303678.png)
+![hotel-verified](./azure-iam.assets/hotel-verified.webp)
 
 ---
 
@@ -96,9 +96,9 @@
 
 ### IAM Example
 
-- Individual permissions, such as accessing the exercise room and a specific guest room, are collected into roles, which can be granted to individual users. When you're staying at the hotel, you're granted the Hotel Patron role. Hotel room service staff would be granted the Hotel Room Service role. This role permits access to all hotel guest rooms (but only between 11am and 4pm), the laundry room, and the supply closets on each floor.
+- Individual permissions (such as accessing the gym or a specific room) are grouped into roles assigned to users. Guests receive the Hotel Patron role, while staff receive the Hotel Room Service role, granting access to all guest rooms (from 11 AM to 4 PM), the laundry room, and supply closets.
 
-![image-20261207114332840](./azure-iam.assets/image-20261207114332840.png)
+![room-service-role](./azure-iam.assets/room-service-role.webp)
 
 ---
 
@@ -169,6 +169,6 @@
 
 ### Resources
 
-- https://learn.microsoft.com/en-us/entra/fundamentals/identity-fundamental-concepts
-- https://learn.microsoft.com/en-us/azure/role-based-access-control/overview
-- https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra
+- [Microsoft IAM fundamental concepts](https://learn.microsoft.com/en-us/entra/fundamentals/identity-fundamental-concepts)
+- [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview)
+- [What is Microsoft Entra](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra)
